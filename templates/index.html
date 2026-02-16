@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mushroom Classification</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: url("{{ url_for('static', filename='bg.jpg') }}") no-repeat center center/cover;
+            height: 100vh;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-top: 150px;
+        }
+
+        h1 {
+            font-size: 50px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Smartbridge</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/images">Images</a>
+        <a href="/predict">Predict</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Mushroom Classification <br> Using Transfer Learning</h1>
+    <br>
+    <a href="/about" class="btn">ABOUT MUSHROOMS</a>
+</div>
+
+</body>
+</html>
